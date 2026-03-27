@@ -1,0 +1,643 @@
+[
+
+    {
+  
+      "label_id": "FT001",
+  
+      "label_name": "人工智能",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "AI技术",
+  
+      "description": "人工智能算法、算力、应用全产业链",
+  
+      "keywords": ["人工智能", "AI", "大模型", "机器学习", "深度学习"],
+  
+      "related_indices": ["931071.CSI", "399971.SZ"],
+  
+      "related_etfs": ["515070", "159819", "515000", "515050"],
+  
+      "investment_logic": "AI算力基础设施、AI应用、AI芯片",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "大模型",
+  
+          "description": "GPT、文心一言等大语言模型",
+  
+          "companies": ["百度", "阿里", "腾讯", "科大讯飞"],
+  
+          "etfs": ["515070", "159819"]
+  
+        },
+  
+        {
+  
+          "name": "AI芯片",
+  
+          "description": "GPU、TPU、NPU等AI专用芯片",
+  
+          "companies": ["英伟达", "寒武纪", "海光信息"],
+  
+          "etfs": ["512760", "159813"]
+  
+        },
+  
+        {
+  
+          "name": "智能机器人",
+  
+          "description": "工业机器人、服务机器人、人形机器人",
+  
+          "companies": ["埃斯顿", "汇川技术", "优必选"],
+  
+          "etfs": ["159770", "562500"]
+  
+        },
+  
+        {
+  
+          "name": "自动驾驶",
+  
+          "description": "自动驾驶芯片、传感器、算法",
+  
+          "companies": ["百度Apollo", "小鹏", "理想"],
+  
+          "etfs": ["159869", "516110"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT002",
+  
+      "label_name": "新能源",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "清洁能源",
+  
+      "description": "光伏、风电、储能、氢能、新能源汽车全产业链",
+  
+      "keywords": ["新能源", "光伏", "风电", "储能", "氢能", "新能源汽车"],
+  
+      "related_indices": ["931809.CSI", "399808.SZ"],
+  
+      "related_etfs": ["515790", "159863", "159857", "159871"],
+  
+      "investment_logic": "碳中和背景下能源革命",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "光伏",
+  
+          "description": "硅料、硅片、电池片、组件、逆变器",
+  
+          "companies": ["隆基绿能", "通威股份", "晶科能源"],
+  
+          "etfs": ["515790", "159863"]
+  
+        },
+  
+        {
+  
+          "name": "风电",
+  
+          "description": "风机、叶片、塔筒、海缆",
+  
+          "companies": ["金风科技", "明阳智能", "东方电缆"],
+  
+          "etfs": ["159611", "516850"]
+  
+        },
+  
+        {
+  
+          "name": "储能",
+  
+          "description": "锂电池储能、抽水蓄能、压缩空气储能",
+  
+          "companies": ["宁德时代", "亿纬锂能", "比亚迪"],
+  
+          "etfs": ["159546", "159366"]
+  
+        },
+  
+        {
+  
+          "name": "氢能",
+  
+          "description": "制氢、储氢、运氢、燃料电池",
+  
+          "companies": ["亿华通", "潍柴动力", "美锦能源"],
+  
+          "etfs": ["159890"]
+  
+        },
+  
+        {
+  
+          "name": "新能源汽车",
+  
+          "description": "整车、电池、电机、电控、充电桩",
+  
+          "companies": ["比亚迪", "宁德时代", "理想", "蔚来"],
+  
+          "etfs": ["159871", "516390"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT003",
+  
+      "label_name": "生物科技",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "生命科学",
+  
+      "description": "基因编辑、创新药、医疗器械、生物疫苗",
+  
+      "keywords": ["生物科技", "基因编辑", "创新药", "医疗器械", "疫苗"],
+  
+      "related_indices": ["000933.SH", "399989.SZ"],
+  
+      "related_etfs": ["159929", "512170", "159882", "159883"],
+  
+      "investment_logic": "人口老龄化、医疗创新、政策支持",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "基因编辑",
+  
+          "description": "CRISPR、基因治疗、细胞治疗",
+  
+          "companies": ["药明康德", "金斯瑞", "华大基因"],
+  
+          "etfs": ["159929", "159882"]
+  
+        },
+  
+        {
+  
+          "name": "创新药",
+  
+          "description": "PD-1、ADC、CAR-T、靶向药",
+  
+          "companies": ["恒瑞医药", "信达生物", "百济神州"],
+  
+          "etfs": ["159992", "512010"]
+  
+        },
+  
+        {
+  
+          "name": "医疗器械",
+  
+          "description": "高端影像、手术机器人、体外诊断",
+  
+          "companies": ["迈瑞医疗", "联影医疗", "微创机器人"],
+  
+          "etfs": ["159883", "159825"]
+  
+        },
+  
+        {
+  
+          "name": "生物疫苗",
+  
+          "description": "mRNA疫苗、重组蛋白疫苗、病毒载体疫苗",
+  
+          "companies": ["智飞生物", "沃森生物", "康希诺"],
+  
+          "etfs": ["159929", "512290"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT004",
+  
+      "label_name": "半导体",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "核心硬件",
+  
+      "description": "芯片设计、制造、封装测试、设备材料全产业链",
+  
+      "keywords": ["半导体", "芯片", "集成电路", "晶圆", "封测"],
+  
+      "related_indices": ["931865.CSI", "399971.SZ"],
+  
+      "related_etfs": ["512480", "512760", "159813", "159801"],
+  
+      "investment_logic": "国产替代、自主可控、AI需求爆发",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "芯片设计",
+  
+          "description": "CPU、GPU、存储芯片、模拟芯片",
+  
+          "companies": ["海光信息", "寒武纪", "兆易创新"],
+  
+          "etfs": ["512760", "159813"]
+  
+        },
+  
+        {
+  
+          "name": "芯片制造",
+  
+          "description": "晶圆代工、IDM模式",
+  
+          "companies": ["中芯国际", "华虹半导体"],
+  
+          "etfs": ["512480", "159981"]
+  
+        },
+  
+        {
+  
+          "name": "半导体设备",
+  
+          "description": "光刻机、刻蚀机、薄膜沉积、检测设备",
+  
+          "companies": ["北方华创", "中微公司", "盛美上海"],
+  
+          "etfs": ["159516", "512480"]
+  
+        },
+  
+        {
+  
+          "name": "半导体材料",
+  
+          "description": "硅片、光刻胶、电子特气、靶材",
+  
+          "companies": ["沪硅产业", "南大光电", "雅克科技"],
+  
+          "etfs": ["159813", "512480"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT005",
+  
+      "label_name": "量子科技",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "前沿科技",
+  
+      "description": "量子计算、量子通信、量子测量",
+  
+      "keywords": ["量子", "量子计算", "量子通信", "量子加密"],
+  
+      "related_indices": ["931864.CSI", "399971.SZ"],
+  
+      "related_etfs": ["159873", "515050"],
+  
+      "investment_logic": "国家战略、技术突破、未来应用",
+  
+      "risk_level": "极高",
+  
+      "expected_return": "极高",
+  
+      "holding_period": "长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "量子计算",
+  
+          "description": "超导量子、离子阱、光量子计算",
+  
+          "companies": ["本源量子", "国盾量子", "中兴通讯"],
+  
+          "etfs": ["159873"]
+  
+        },
+  
+        {
+  
+          "name": "量子通信",
+  
+          "description": "量子密钥分发、量子隐形传态",
+  
+          "companies": ["国盾量子", "亨通光电", "凯乐科技"],
+  
+          "etfs": ["159873", "515050"]
+  
+        },
+  
+        {
+  
+          "name": "量子测量",
+  
+          "description": "原子钟、量子雷达、量子传感器",
+  
+          "companies": ["国盾量子", "中航光电"],
+  
+          "etfs": ["159873"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT006",
+  
+      "label_name": "航空航天",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "高端制造",
+  
+      "description": "商业航天、卫星导航、航空发动机、无人机",
+  
+      "keywords": ["航空航天", "商业航天", "卫星", "航空发动机", "无人机"],
+  
+      "related_indices": ["399971.SZ", "931120.CSI"],
+  
+      "related_etfs": ["512680", "159825", "515850"],
+  
+      "investment_logic": "国防安全、商业航天发展、国产替代",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "商业航天",
+  
+          "description": "卫星发射、火箭制造、空间站",
+  
+          "companies": ["中国卫星", "航天电子", "航天电器"],
+  
+          "etfs": ["512680", "159825"]
+  
+        },
+  
+        {
+  
+          "name": "卫星导航",
+  
+          "description": "北斗导航、卫星通信、遥感卫星",
+  
+          "companies": ["中国卫星", "北斗星通", "海格通信"],
+  
+          "etfs": ["159825", "515850"]
+  
+        },
+  
+        {
+  
+          "name": "航空发动机",
+  
+          "description": "涡扇发动机、涡轴发动机、燃气轮机",
+  
+          "companies": ["航发动力", "航发控制", "航发科技"],
+  
+          "etfs": ["512680", "159825"]
+  
+        },
+  
+        {
+  
+          "name": "无人机",
+  
+          "description": "工业无人机、军用无人机、消费无人机",
+  
+          "companies": ["大疆创新", "航天彩虹", "纵横股份"],
+  
+          "etfs": ["159825", "512680"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT007",
+  
+      "label_name": "新材料",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "先进材料",
+  
+      "description": "石墨烯、碳纤维、超导材料、特种合金",
+  
+      "keywords": ["新材料", "石墨烯", "碳纤维", "超导", "特种合金"],
+  
+      "related_indices": ["931871.CSI", "399971.SZ"],
+  
+      "related_etfs": ["159825", "515850", "159760"],
+  
+      "investment_logic": "产业升级、进口替代、下游需求增长",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "石墨烯",
+  
+          "description": "石墨烯薄膜、石墨烯粉体、石墨烯复合材料",
+  
+          "companies": ["方大炭素", "贝特瑞", "道氏技术"],
+  
+          "etfs": ["159825", "159760"]
+  
+        },
+  
+        {
+  
+          "name": "碳纤维",
+  
+          "description": "T300-T1000级碳纤维、碳纤维复材",
+  
+          "companies": ["中复神鹰", "光威复材", "中简科技"],
+  
+          "etfs": ["159825", "512680"]
+  
+        },
+  
+        {
+  
+          "name": "超导材料",
+  
+          "description": "低温超导、高温超导、超导电缆",
+  
+          "companies": ["西部超导", "永鼎股份", "联创光电"],
+  
+          "etfs": ["159825"]
+  
+        },
+  
+        {
+  
+          "name": "特种合金",
+  
+          "description": "高温合金、钛合金、超高强度钢",
+  
+          "companies": ["抚顺特钢", "宝钢股份", "钢研高纳"],
+  
+          "etfs": ["512400", "515180"]
+  
+        }
+  
+      ]
+  
+    },
+  
+    {
+  
+      "label_id": "FT008",
+  
+      "label_name": "数字经济基础设施",
+  
+      "label_type": "未来产业技术标签",
+  
+      "sub_category": "数字基建",
+  
+      "description": "数据中心、云计算、5G/6G通信、物联网",
+  
+      "keywords": ["数字基建", "数据中心", "云计算", "5G", "物联网"],
+  
+      "related_indices": ["931071.CSI", "399971.SZ"],
+  
+      "related_etfs": ["515800", "159825", "515050", "515880"],
+  
+      "investment_logic": "数字中国建设、企业数字化转型",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中长期",
+  
+      "sub_sectors": [
+  
+        {
+  
+          "name": "数据中心",
+  
+          "description": "IDC机房、服务器、存储设备",
+  
+          "companies": ["万国数据", "世纪互联", "宝信软件"],
+  
+          "etfs": ["515800", "159825"]
+  
+        },
+  
+        {
+  
+          "name": "云计算",
+  
+          "description": "公有云、私有云、混合云服务",
+  
+          "companies": ["阿里云", "腾讯云", "华为云"],
+  
+          "etfs": ["515800", "159825"]
+  
+        },
+  
+        {
+  
+          "name": "5G/6G通信",
+  
+          "description": "基站设备、光模块、通信网络",
+  
+          "companies": ["中兴通讯", "烽火通信", "中际旭创"],
+  
+          "etfs": ["515050", "159825"]
+  
+        },
+  
+        {
+  
+          "name": "物联网",
+  
+          "description": "传感器、物联网平台、智能终端",
+  
+          "companies": ["移远通信", "广和通", "拓邦股份"],
+  
+          "etfs": ["159825", "515880"]
+  
+        }
+  
+      ]
+  
+    }
+  
+  ]

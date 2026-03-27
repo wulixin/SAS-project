@@ -1,0 +1,243 @@
+[
+
+    {
+  
+      "label_id": "GS001",
+  
+      "label_name": "地缘政治风险",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "地缘政治紧张局势、大国博弈、国际关系恶化",
+  
+      "keywords": ["地缘政治", "大国博弈", "国际关系", "制裁"],
+  
+      "related_indices": ["AU99.99.SGE", "000300.SH"],
+  
+      "related_etfs": ["518880", "159934", "510300", "159919"],
+  
+      "investment_logic": "避险资产配置（黄金）、防御性行业",
+  
+      "risk_level": "高",
+  
+      "expected_return": "不确定",
+  
+      "holding_period": "短期",
+  
+      "trigger_events": ["国际制裁升级", "外交冲突", "军事演习", "领土争端"],
+  
+      "risk_hedging": ["黄金", "债券", "美元资产"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS002",
+  
+      "label_name": "战争冲突",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "局部战争、军事冲突、恐怖袭击",
+  
+      "keywords": ["战争", "军事冲突", "恐怖袭击", "地区冲突"],
+  
+      "related_indices": ["AU99.99.SGE", "NH0100.NHF"],
+  
+      "related_etfs": ["518880", "159934", "159981", "159937"],
+  
+      "investment_logic": "黄金、原油、军工、避险资产",
+  
+      "risk_level": "极高",
+  
+      "expected_return": "不确定",
+  
+      "holding_period": "短期",
+  
+      "trigger_events": ["局部战争爆发", "恐怖袭击", "军事政变"],
+  
+      "risk_hedging": ["黄金", "原油", "军工股", "债券"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS003",
+  
+      "label_name": "贸易摩擦",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "贸易战、关税壁垒、供应链脱钩",
+  
+      "keywords": ["贸易战", "关税", "贸易摩擦", "供应链脱钩"],
+  
+      "related_indices": ["000300.SH", "000905.SH"],
+  
+      "related_etfs": ["159929", "512660", "159825", "510300"],
+  
+      "investment_logic": "关注自主可控、国产替代、内需消费",
+  
+      "risk_level": "高",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中长期",
+  
+      "trigger_events": ["加征关税", "技术封锁", "实体清单", "贸易谈判破裂"],
+  
+      "risk_hedging": ["内需消费", "自主可控", "农业", "黄金"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS004",
+  
+      "label_name": "金融制裁",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "金融封锁、SWIFT排除、资产冻结",
+  
+      "keywords": ["金融制裁", "SWIFT", "资产冻结", "金融脱钩"],
+  
+      "related_indices": ["AU99.99.SGE", "000300.SH"],
+  
+      "related_etfs": ["518880", "159934", "159937"],
+  
+      "investment_logic": "黄金、人民币资产、跨境支付替代",
+  
+      "risk_level": "极高",
+  
+      "expected_return": "不确定",
+  
+      "holding_period": "短期",
+  
+      "trigger_events": ["SWIFT排除", "央行资产冻结", "银行制裁"],
+  
+      "risk_hedging": ["黄金", "数字货币", "跨境支付", "人民币国际化"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS005",
+  
+      "label_name": "汇率波动",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "汇率剧烈波动、货币危机、资本外流",
+  
+      "keywords": ["汇率", "贬值", "资本外流", "货币危机"],
+  
+      "related_indices": ["USDCNY", "AU99.99.SGE"],
+  
+      "related_etfs": ["518880", "159934", "511010", "159941"],
+  
+      "investment_logic": "黄金、美元资产QDII、债券",
+  
+      "risk_level": "高",
+  
+      "expected_return": "不确定",
+  
+      "holding_period": "短期",
+  
+      "trigger_events": ["汇率跌破关键点位", "央行干预", "资本管制升级"],
+  
+      "risk_hedging": ["黄金", "美元资产", "债券", "港股通"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS006",
+  
+      "label_name": "疫情冲击",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "重大疫情、公共卫生危机、经济停摆",
+  
+      "keywords": ["疫情", "公共卫生", "封控", "经济停摆"],
+  
+      "related_indices": ["000300.SH", "000933.SH"],
+  
+      "related_etfs": ["159929", "512170", "512290", "510300"],
+  
+      "investment_logic": "医药、在线经济、必需消费、债券",
+  
+      "risk_level": "高",
+  
+      "expected_return": "不确定",
+  
+      "holding_period": "中期",
+  
+      "trigger_events": ["重大疫情爆发", "封城封控", "疫苗失效"],
+  
+      "risk_hedging": ["医药", "在线服务", "必需消费", "债券"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS007",
+  
+      "label_name": "极端天气",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "极端气候、自然灾害、能源危机",
+  
+      "keywords": ["极端天气", "自然灾害", "能源危机", "粮食安全"],
+  
+      "related_indices": ["A.DCE", "C.CBOT", "NH0100.NHF"],
+  
+      "related_etfs": ["159865", "159937", "159981"],
+  
+      "investment_logic": "农产品、能源、灾后重建",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中期",
+  
+      "trigger_events": ["极端高温严寒", "洪涝干旱", "台风地震"],
+  
+      "risk_hedging": ["农产品", "能源", "保险", "基建"]
+  
+    },
+  
+    {
+  
+      "label_id": "GS008",
+  
+      "label_name": "金融危机",
+  
+      "label_type": "地缘黑天鹅类",
+  
+      "description": "银行危机、债务违约、系统性金融风险",
+  
+      "keywords": ["金融危机", "银行危机", "债务违约", "流动性危机"],
+  
+      "related_indices": ["000012.SH", "AU99.99.SGE"],
+  
+      "related_etfs": ["511010", "518880", "159934", "511260"],
+  
+      "investment_logic": "黄金、国债、货币基金、现金",
+  
+      "risk_level": "极高",
+  
+      "expected_return": "不确定",
+  
+      "holding_period": "短期",
+  
+      "trigger_events": ["银行倒闭", "主权债务违约", "流动性枯竭"],
+  
+      "risk_hedging": ["黄金", "国债", "货币基金", "现金"]
+  
+    }
+  
+  ]

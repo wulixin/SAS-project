@@ -1,0 +1,263 @@
+[
+
+    {
+  
+      "label_id": "PT001",
+  
+      "label_name": "国企改革",
+  
+      "label_type": "政策主题类",
+  
+      "description": "国有企业混合所有制改革、股权激励、资产重组",
+  
+      "keywords": ["国企改革", "混改", "央企重组", "股权激励"],
+  
+      "related_indices": ["000019.SH", "399971.SZ"],
+  
+      "related_etfs": ["159928", "510060"],
+  
+      "investment_logic": "关注改革力度大的央企和地方国企",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT002",
+  
+      "label_name": "一带一路",
+  
+      "label_type": "政策主题类",
+  
+      "description": "丝绸之路经济带和21世纪海上丝绸之路建设",
+  
+      "keywords": ["一带一路", "丝绸之路", "基础设施", "海外工程"],
+  
+      "related_indices": ["399991.SZ", "H30151.CSI"],
+  
+      "related_etfs": ["159825", "515580"],
+  
+      "investment_logic": "关注基建、工程机械、港口航运",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中长期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT003",
+  
+      "label_name": "乡村振兴",
+  
+      "label_type": "政策主题类",
+  
+      "description": "农村产业发展、农业现代化、农村基础设施建设",
+  
+      "keywords": ["乡村振兴", "农业现代化", "农村建设"],
+  
+      "related_indices": ["000016.SH", "399971.SZ"],
+  
+      "related_etfs": ["159825", "159859"],
+  
+      "investment_logic": "关注农业科技、农村消费、基础设施",
+  
+      "risk_level": "低",
+  
+      "expected_return": "低中",
+  
+      "holding_period": "长期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT004",
+  
+      "label_name": "碳中和碳达峰",
+  
+      "label_type": "政策主题类",
+  
+      "description": "2030年碳达峰、2060年碳中和目标相关产业",
+  
+      "keywords": ["碳中和", "碳达峰", "绿色低碳", "节能减排"],
+  
+      "related_indices": ["931605.CSI", "399971.SZ"],
+  
+      "related_etfs": ["159790", "159766", "516850", "159611"],
+  
+      "investment_logic": "关注清洁能源、节能环保、新能源汽车",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "长期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT005",
+  
+      "label_name": "数字经济",
+  
+      "label_type": "政策主题类",
+  
+      "description": "数字化转型、大数据、云计算、人工智能应用",
+  
+      "keywords": ["数字经济", "数字化", "大数据", "云计算"],
+  
+      "related_indices": ["931582.CSI", "399971.SZ"],
+  
+      "related_etfs": ["515800", "159825", "515000", "515050"],
+  
+      "investment_logic": "关注云计算、大数据、人工智能、区块链",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中长期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT006",
+  
+      "label_name": "科技创新",
+  
+      "label_type": "政策主题类",
+  
+      "description": "科技自主创新、核心技术攻关、科技强国",
+  
+      "keywords": ["科技创新", "自主创新", "科技强国", "核心技术"],
+  
+      "related_indices": ["000688.SH", "399673.SZ"],
+  
+      "related_etfs": ["515000", "159981", "512760", "512980"],
+  
+      "investment_logic": "关注半导体、芯片、计算机、通信",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT007",
+  
+      "label_name": "医疗改革",
+  
+      "label_type": "政策主题类",
+  
+      "description": "医疗体制改革、医保支付改革、医药创新",
+  
+      "keywords": ["医疗改革", "医保改革", "医药创新", "分级诊疗"],
+  
+      "related_indices": ["000933.SH", "399989.SZ"],
+  
+      "related_etfs": ["159929", "512170", "159882", "159883"],
+  
+      "investment_logic": "关注创新药、医疗器械、医疗服务",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "中长期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT008",
+  
+      "label_name": "教育改革",
+  
+      "label_type": "政策主题类",
+  
+      "description": "教育公平、职业教育发展、在线教育规范",
+  
+      "keywords": ["教育改革", "职业教育", "在线教育"],
+  
+      "related_indices": ["399971.SZ"],
+  
+      "related_etfs": ["159867"],
+  
+      "investment_logic": "关注职业教育、教育信息化",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT009",
+  
+      "label_name": "区域发展",
+  
+      "label_type": "政策主题类",
+  
+      "description": "京津冀协同发展、长三角一体化、粤港澳大湾区",
+  
+      "keywords": ["京津冀", "长三角", "粤港澳大湾区", "区域发展"],
+  
+      "related_indices": ["000300.SH", "399971.SZ"],
+  
+      "related_etfs": ["159940", "512900"],
+  
+      "investment_logic": "关注区域龙头企业、基建、地产",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中长期"
+  
+    },
+  
+    {
+  
+      "label_id": "PT010",
+  
+      "label_name": "新基建",
+  
+      "label_type": "政策主题类",
+  
+      "description": "5G基站、数据中心、人工智能、工业互联网、特高压",
+  
+      "keywords": ["新基建", "5G", "数据中心", "工业互联网", "特高压"],
+  
+      "related_indices": ["931604.CSI", "399971.SZ"],
+  
+      "related_etfs": ["515050", "515880", "159611", "512760"],
+  
+      "investment_logic": "关注5G、数据中心、人工智能基础设施",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "中期"
+  
+    }
+  
+  ]

@@ -1,0 +1,214 @@
+宏观周期类标签.json
++106
+
+[
+
+  {
+
+    "label_id": "MC001",
+
+    "label_name": "经济复苏",
+
+    "label_type": "宏观周期类",
+
+    "description": "经济从衰退转向复苏阶段，GDP增速回升，企业盈利改善",
+
+    "keywords": ["复苏", "回升", "反弹", "增长"],
+
+    "related_indices": ["000300.SH", "000905.SH", "000852.SH"],
+
+    "related_etfs": ["510300", "159919", "510500", "159915", "512100"],
+
+    "investment_logic": "复苏期配置股票类资产，关注周期性行业",
+
+    "risk_level": "中",
+
+    "expected_return": "中高",
+
+    "holding_period": "中期"
+
+  },
+
+  {
+
+    "label_id": "MC002",
+
+    "label_name": "经济过热",
+
+    "label_type": "宏观周期类",
+
+    "description": "经济增长过快，通胀压力上升，央行可能加息",
+
+    "keywords": ["过热", "通胀", "加息", "紧缩"],
+
+    "related_indices": ["000012.SH", "H11053.CSI"],
+
+    "related_etfs": ["511010", "511260", "159937", "518880"],
+
+    "investment_logic": "过热期配置商品和抗通胀资产",
+
+    "risk_level": "高",
+
+    "expected_return": "高",
+
+    "holding_period": "短期"
+
+  },
+
+  {
+
+    "label_id": "MC003",
+
+    "label_name": "经济滞胀",
+
+    "label_type": "宏观周期类",
+
+    "description": "经济增长停滞，通胀高企，投资环境恶化",
+
+    "keywords": ["滞胀", "停滞", "通胀高"],
+
+    "related_indices": ["AU99.99.SGE", "000012.SH"],
+
+    "related_etfs": ["518880", "159934", "511010", "159937"],
+
+    "investment_logic": "滞胀期配置黄金、债券等防御性资产",
+
+    "risk_level": "高",
+
+    "expected_return": "低",
+
+    "holding_period": "短期"
+
+  },
+
+  {
+
+    "label_id": "MC004",
+
+    "label_name": "经济衰退",
+
+    "label_type": "宏观周期类",
+
+    "description": "经济增速下滑，企业盈利下降，失业率上升",
+
+    "keywords": ["衰退", "下滑", "下降", "失业"],
+
+    "related_indices": ["000012.SH", "H11053.CSI"],
+
+    "related_etfs": ["511010", "511260", "511220", "159926"],
+
+    "investment_logic": "衰退期配置债券等固定收益类资产",
+
+    "risk_level": "低",
+
+    "expected_return": "低",
+
+    "holding_period": "中长期"
+
+  },
+
+  {
+
+    "label_id": "MC005",
+
+    "label_name": "利率上行",
+
+    "label_type": "宏观周期类",
+
+    "description": "央行加息周期，市场利率上升",
+
+    "keywords": ["加息", "利率上升", "紧缩"],
+
+    "related_indices": ["000012.SH", "H11053.CSI"],
+
+    "related_etfs": ["511010", "511260", "159926"],
+
+    "investment_logic": "利率上行期关注短债和货币基金",
+
+    "risk_level": "低",
+
+    "expected_return": "低",
+
+    "holding_period": "短期"
+
+  },
+
+  {
+
+    "label_id": "MC006",
+
+    "label_name": "利率下行",
+
+    "label_type": "宏观周期类",
+
+    "description": "央行降息周期，市场利率下降",
+
+    "keywords": ["降息", "利率下降", "宽松"],
+
+    "related_indices": ["000300.SH", "000905.SH"],
+
+    "related_etfs": ["510300", "159919", "510500", "159915"],
+
+    "investment_logic": "利率下行期利好股票和长债",
+
+    "risk_level": "中",
+
+    "expected_return": "中高",
+
+    "holding_period": "中期"
+
+  },
+
+  {
+
+    "label_id": "MC007",
+
+    "label_name": "通胀上升",
+
+    "label_type": "宏观周期类",
+
+    "description": "CPI、PPI上涨，通胀压力增大",
+
+    "keywords": ["通胀", "CPI上涨", "物价上涨"],
+
+    "related_indices": ["AU99.99.SGE", "NH0100.NHF"],
+
+    "related_etfs": ["518880", "159934", "159937", "159980"],
+
+    "investment_logic": "通胀上升期配置商品和抗通胀资产",
+
+    "risk_level": "中高",
+
+    "expected_return": "中高",
+
+    "holding_period": "中期"
+
+  },
+
+  {
+
+    "label_id": "MC008",
+
+    "label_name": "通胀回落",
+
+    "label_type": "宏观周期类",
+
+    "description": "CPI、PPI下降，通胀压力缓解",
+
+    "keywords": ["通胀回落", "CPI下降", "物价稳定"],
+
+    "related_indices": ["000300.SH", "000905.SH"],
+
+    "related_etfs": ["510300", "159919", "510500", "159915"],
+
+    "investment_logic": "通胀回落期利好成长股",
+
+    "risk_level": "中",
+
+    "expected_return": "中",
+
+    "holding_period": "中期"
+
+  }
+
+]

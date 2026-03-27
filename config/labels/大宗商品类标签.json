@@ -1,0 +1,303 @@
+[
+
+    {
+  
+      "label_id": "CC001",
+  
+      "label_name": "黄金",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "贵金属",
+  
+      "description": "黄金现货及期货相关投资标的",
+  
+      "keywords": ["黄金", "贵金属", "避险", "抗通胀"],
+  
+      "related_indices": ["AU99.99.SGE", "XAUUSD"],
+  
+      "related_etfs": ["518880", "159934", "159812"],
+  
+      "investment_logic": "避险资产、抗通胀、货币贬值对冲",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中长期",
+  
+      "price_drivers": ["美元指数", "实际利率", "地缘政治风险", "通胀预期"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC002",
+  
+      "label_name": "白银",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "贵金属",
+  
+      "description": "白银现货及期货相关投资标的",
+  
+      "keywords": ["白银", "贵金属", "工业金属", "光伏"],
+  
+      "related_indices": ["AG99.99.SGE", "XAGUSD"],
+  
+      "related_etfs": ["161226"],
+  
+      "investment_logic": "兼具贵金属和工业金属属性",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中期",
+  
+      "price_drivers": ["工业需求", "光伏装机", "黄金价格", "经济周期"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC003",
+  
+      "label_name": "原油",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "能源化工",
+  
+      "description": "原油现货及期货相关投资标的",
+  
+      "keywords": ["原油", "石油", "能源", "化工"],
+  
+      "related_indices": ["BZ", "WTI", "SCINE.INE"],
+  
+      "related_etfs": ["159981", "160416"],
+  
+      "investment_logic": "经济复苏、通胀预期、地缘政治",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "短期",
+  
+      "price_drivers": ["OPEC产量", "全球需求", "地缘政治", "库存水平"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC004",
+  
+      "label_name": "天然气",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "能源化工",
+  
+      "description": "天然气现货及期货相关投资标的",
+  
+      "keywords": ["天然气", "能源", "供暖"],
+  
+      "related_indices": ["NG", "PGN.INE"],
+  
+      "related_etfs": ["159981"],
+  
+      "investment_logic": "季节性需求、能源转型",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "短期",
+  
+      "price_drivers": ["季节性需求", "库存水平", "液化天然气出口", "天气"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC005",
+  
+      "label_name": "铜",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "有色金属",
+  
+      "description": "铜现货及期货相关投资标的，铜博士",
+  
+      "keywords": ["铜", "有色金属", "工业金属", "经济晴雨表"],
+  
+      "related_indices": ["HG", "CU.SHF"],
+  
+      "related_etfs": ["159854", "512400"],
+  
+      "investment_logic": "经济复苏领先指标，新能源需求",
+  
+      "risk_level": "中高",
+  
+      "expected_return": "中高",
+  
+      "holding_period": "中期",
+  
+      "price_drivers": ["中国经济", "电网投资", "新能源需求", "库存水平"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC006",
+  
+      "label_name": "铝",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "有色金属",
+  
+      "description": "铝现货及期货相关投资标的",
+  
+      "keywords": ["铝", "有色金属", "轻量化", "新能源"],
+  
+      "related_indices": ["AH", "AL.SHF"],
+  
+      "related_etfs": ["160624"],
+  
+      "investment_logic": "轻量化需求、新能源车、碳中和限产",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中期",
+  
+      "price_drivers": ["产能限制", "新能源车需求", "电力成本", "库存"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC007",
+  
+      "label_name": "锂",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "稀有金属",
+  
+      "description": "锂矿及锂盐相关投资标的",
+  
+      "keywords": ["锂", "新能源", "锂电池", "电动汽车"],
+  
+      "related_indices": ["LCGS.SPG", "888088.SS"],
+  
+      "related_etfs": ["159755", "159871"],
+  
+      "investment_logic": "新能源车爆发式增长，供需偏紧",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中长期",
+  
+      "price_drivers": ["新能源车销量", "储能需求", "锂矿供应", "技术进步"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC008",
+  
+      "label_name": "稀土",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "稀有金属",
+  
+      "description": "稀土元素及相关产品投资标的",
+  
+      "keywords": ["稀土", "永磁材料", "新能源", "国防军工"],
+  
+      "related_indices": ["999008.SS", "MMPI.MEI"],
+  
+      "related_etfs": ["516780", "159713"],
+  
+      "investment_logic": "战略资源、新能源、军工需求",
+  
+      "risk_level": "高",
+  
+      "expected_return": "高",
+  
+      "holding_period": "中长期",
+  
+      "price_drivers": ["出口管制", "新能源需求", "军工订单", "环保限产"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC009",
+  
+      "label_name": "铁矿石",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "黑色金属",
+  
+      "description": "铁矿石现货及期货相关投资标的",
+  
+      "keywords": ["铁矿石", "钢铁", "基建", "房地产"],
+  
+      "related_indices": ["I", "IO.DCE"],
+  
+      "related_etfs": ["515180"],
+  
+      "investment_logic": "基建投资、房地产需求",
+  
+      "risk_level": "高",
+  
+      "expected_return": "中",
+  
+      "holding_period": "短期",
+  
+      "price_drivers": ["中国钢铁产量", "澳大利亚巴西供应", "港口库存", "房地产投资"]
+  
+    },
+  
+    {
+  
+      "label_id": "CC010",
+  
+      "label_name": "农产品综合",
+  
+      "label_type": "大宗商品类",
+  
+      "sub_category": "农产品",
+  
+      "description": "农产品期货及相关股票投资标的",
+  
+      "keywords": ["农产品", "粮食", "大豆", "玉米"],
+  
+      "related_indices": ["C", "S", "A.DCE"],
+  
+      "related_etfs": ["159865", "159928"],
+  
+      "investment_logic": "粮食安全、通胀对冲、天气因素",
+  
+      "risk_level": "中",
+  
+      "expected_return": "中",
+  
+      "holding_period": "中期",
+  
+      "price_drivers": ["天气", "种植面积", "库存消费比", "贸易政策"]
+  
+    }
+  
+  ]
